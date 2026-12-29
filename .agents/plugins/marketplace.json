@@ -1,0 +1,20 @@
+{
+  "name": "cl-ng-tools",
+  "interface": {
+    "displayName": "CL NG"
+  },
+  "plugins": [
+    {
+      "name": "cl-ng-handoff",
+      "source": {
+        "source": "local",
+        "path": "./plugin-handoff"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
