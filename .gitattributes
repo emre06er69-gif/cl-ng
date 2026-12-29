@@ -1,0 +1,2 @@
+# Preserve the exact released ZIP contents when installed from Git on Windows.
+plugin-handoff/** -text

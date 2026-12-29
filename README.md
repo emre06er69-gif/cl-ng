@@ -4,7 +4,7 @@
 
 Windows x64 · 14-day local trial · ChatGPT and Codex companion · Version 9.8.9
 
-[Windows download](https://github.com/emre06er69-gif/cl-ng/releases/download/v9.8.9/CL-NG-Windows-x64-9.8.9.zip) · [ChatGPT plugin ZIP](https://github.com/emre06er69-gif/cl-ng/releases/download/v9.8.9/CL-NG-Handoff-9.8.9.zip) · [SHA-256 checksums](https://github.com/emre06er69-gif/cl-ng/releases/download/v9.8.9/SHA256SUMS.txt) · [Deutsch](#deutsch)
+[Product page](https://emre06er69-gif.github.io/cl-ng/?lang=en) · [Windows download](https://github.com/emre06er69-gif/cl-ng/releases/download/v9.8.9/CL-NG-Windows-x64-9.8.9.zip) · [ChatGPT plugin ZIP](https://github.com/emre06er69-gif/cl-ng/releases/download/v9.8.9/CL-NG-Handoff-9.8.9.zip) · [SHA-256 checksums](https://github.com/emre06er69-gif/cl-ng/releases/download/v9.8.9/SHA256SUMS.txt) · [Deutsch](#deutsch)
 
 If a file changes after a passing test, CL NG flags the gap between your notes and the working folder. Review the handoff and choose what to share. Your project stays on your computer.
 
@@ -23,15 +23,15 @@ The plugin appears as **Context Link Next Generation**. Its technical ID is stil
 
 On ChatGPT web, open **Plugins → Add ZIP file** if available and select the [Handoff plugin ZIP](https://github.com/emre06er69-gif/cl-ng/releases/download/v9.8.9/CL-NG-Handoff-9.8.9.zip) as downloaded. You may need workspace permission. Start a new chat, select the plugin and paste the reviewed handoff. If ZIP import is unavailable, you can still paste the text directly into a chat. [OpenAI's plugin instructions](https://help.openai.com/en/articles/20001256-plugins-in-chatgpt)
 
-> Review this CL NG handoff. What should I verify first? Then draft a new next step.  
-> Checkpoint 12 · Goal: keep blank lines during import.  
+> Review this CL NG handoff. What should I verify first? Then draft a new next step.<br>
+> Checkpoint 12 · Goal: keep blank lines during import.<br>
 > The parser tests passed. The parser changed after the test. No new run has been recorded.
 
 The skill should flag the old result, suggest checking the change and rerunning the affected test, and leave saving the next checkpoint to you. It works with text you supply. It cannot browse your PC or write to a journal. Manually imported copies need a new import for updates. This is a direct download, with no official directory listing or affiliation with OpenAI.
 
 ### Optional Codex marketplace
 
-For Codex versions with plugin support, review the [skill](plugin-handoff/skills/cl-ng-handoff/SKILL.md) and run:
+For Codex versions with plugin support, review the [skill](plugin-handoff/skills/cl-ng-handoff/SKILL.md) and run these commands.
 
 ```sh
 codex plugin marketplace add emre06er69-gif/cl-ng --ref v9.8.9
@@ -41,6 +41,8 @@ codex plugin add cl-ng-handoff@cl-ng-tools
 [OpenAI plugin packaging and marketplace guide](https://developers.openai.com/plugins/build/plugins)
 
 ## Deutsch
+
+[Zur deutschen Produktseite](https://emre06er69-gif.github.io/cl-ng/) · [ChatGPT-Anleitung](https://emre06er69-gif.github.io/cl-ng/#handoff)
 
 **Neuer Chat. Dasselbe Projekt.** Context Link Next Generation (CL NG) merkt sich den Fortschritt, offene Fragen und den nächsten Schritt. Nach einer Pause siehst du, ob sich Dateien seit der letzten Notiz geändert haben.
 
