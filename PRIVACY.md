@@ -1,10 +1,10 @@
-# Data, scope and trial terms · CL NG 9.8.8
+# Data, scope and trial terms · Context Link Next Generation (CL NG) 9.8.9
 
 ## Windows
 
 You may download and run this build to evaluate CL NG on Windows x64 for 14 days. The local period begins on first launch, spans all folders in the same Windows profile and uses the system clock. Reading and exporting existing records remain available afterwards. No payment or renewal is triggered. This download does not activate a hosted account.
 
-The Windows application records checkpoints, notes, file metadata, selected paths, checksums and test information under `%LOCALAPPDATA%\CL Intelligence NG`. Optional local source copies are unencrypted. Use only folders you are allowed to process. Keep a separate backup. Export your work before removing any local journal. Removing the application folder alone leaves the journal in your Windows profile.
+Context Link Next Generation records checkpoints, notes, file metadata, selected paths, checksums and test information under `%LOCALAPPDATA%\CL Intelligence NG`. This existing folder name is retained for compatibility with earlier versions. Optional local source copies are unencrypted. Use only folders you are allowed to process. Keep a separate backup. Export your work before removing any local journal. Removing the application folder alone leaves the journal in your Windows profile.
 
 ## ChatGPT and Codex
 

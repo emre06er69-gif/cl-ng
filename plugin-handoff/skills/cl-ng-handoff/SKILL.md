@@ -1,9 +1,9 @@
 ---
 name: cl-ng-handoff
-description: Help resume software development from a CL NG handoff supplied by the user, compare two shared checkpoints, or draft updated checkpoint notes. Use for explicit CL NG handoffs, including German requests to resume a project. No local or remote journal access.
+description: Help resume software development from a Context Link Next Generation (CL NG) handoff supplied by the user, compare two shared checkpoints, or draft updated checkpoint notes. Use for explicit CL NG handoffs, including German requests to resume a project. No local or remote journal access.
 ---
 
-# CL NG Handoff
+# Context Link Next Generation · CL NG Handoff
 
 Respond in the user's language. Work only with the checkpoint text and evidence the user intentionally shares in the current conversation. This skill has no project connection, persistent memory, file watcher or write access.
 

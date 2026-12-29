@@ -1,13 +1,13 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "cl-ng-handoff",
-  "version": "9.8.8",
-  "description": "Resume a software project from a CL NG handoff you share. Check the revision, flag stale notes, and draft the next checkpoint.",
+  "version": "9.8.9",
+  "description": "Context Link Next Generation (CL NG) helps you resume a software project from a handoff you share, review changes and draft the next checkpoint.",
   "extensions": {
     "com.openai": {
       "interface": {
-        "displayName": "CL NG Handoff",
-        "shortDescription": "Resume from a project checkpoint you share",
+        "displayName": "Context Link Next Generation",
+        "shortDescription": "CL NG Handoff · Resume from a shared checkpoint",
         "websiteURL": "https://github.com/emre06er69-gif/cl-ng",
         "defaultPrompt": [
           "Review my CL NG checkpoint and identify the first check before resuming.",

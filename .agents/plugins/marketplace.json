@@ -1,7 +1,7 @@
 {
   "name": "cl-ng-tools",
   "interface": {
-    "displayName": "CL NG"
+    "displayName": "Context Link Next Generation (CL NG)"
   },
   "plugins": [
     {

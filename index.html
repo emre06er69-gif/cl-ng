@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="description" content="Context Link Next Generation (CL NG) · Lokale Checkpoints für Softwareprojekte. Windows x64 14 Tage testen und die geprüfte Übergabe in ChatGPT verwenden.">
+<title>CL NG · Context Link Next Generation — Neuer Chat. Dasselbe Projekt.</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 42 42'%3E%3Crect width='42' height='42' rx='11' fill='%230e3f36'/%3E%3Cpath d='M10 15H27V32H10Z' fill='%239bebc2'/%3E%3Cpath d='M15 10H32V27H15Z' stroke='white' stroke-width='2' fill='%230e3f36'/%3E%3C/svg%3E">
+<style>
+*{box-sizing:border-box}
+:root{--ink:#132f2c;--green:#00694f;--line:#cbd6ce;--muted:#405d56;--pale:#e3efe7;--mint:#acf2cd;--mono:"Cascadia Mono",Consolas,"Liberation Mono",monospace}
+html{background:#f8f8f3;color:var(--ink);font:17px/1.53 "Segoe UI",system-ui,sans-serif;scroll-padding-top:20px}
+html[lang=de] [lang=en],html[lang=en] [lang=de]{display:none!important}
+body,h1,h2,h3,p,ol,ul{margin:0}
+body{overflow-wrap:anywhere}
+a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1px}
+a:hover{color:var(--green)}
+a,button,summary{touch-action:manipulation}
+button,summary{cursor:pointer}
+button{color:inherit;padding:0;border:0;background:transparent;font:inherit}
+:focus-visible{outline:3px solid #c75c22;outline-offset:4px}
+svg{display:block;width:1.2em;height:1.2em;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.sprite{position:absolute;width:0;height:0}
+.wrap{width:min(90%,1170px);margin-inline:auto}
+.row,nav,.brand,.switch,.actions,.btn,.label,.inline{display:flex;align-items:center}
+.row,nav{justify-content:space-between;gap:18px}
+nav{padding:21px 0;border-bottom:1px solid var(--line)}
+.brand{gap:.65rem;text-decoration:none}
+.brand svg{height:42px;width:42px}
+.brand b{display:block;font-size:1.35rem;letter-spacing:-.04em;line-height:1.1}
+.brand span{display:block;color:var(--muted);font-size:.77rem;line-height:1.4;margin-top:3px}
+.menu{font-size:.86rem;font-weight:600;gap:28px}
+.menu>a{text-decoration:none}
+.switch{border:1px solid var(--line);border-radius:8px;padding:3px;gap:1px}
+.switch button{font:600 .79rem var(--mono);padding:9px 11px;border-radius:5px}
+.switch button[aria-pressed=true]{color:white;background:var(--ink)}
+.switch button[aria-pressed=false]:hover{background:var(--pale)}
+.hero{display:grid;grid-template-columns:1.13fr 1fr;gap:6.5%;align-items:center;padding:clamp(54px,6.6vw,92px) 0}
+.hero>*{min-width:0}
+.label,.eyebrow,.number,.time,.stamp{font:600 .74rem/1.45 var(--mono);letter-spacing:.065em;text-transform:uppercase}
+.label,.eyebrow,.number{color:var(--green)}
+.label{gap:9px;flex-wrap:wrap}
+.label:before{content:"";height:8px;width:8px;background:var(--green);box-shadow:0 0 0 4px #dcece3;border-radius:100%;margin:0 4px}
+h1,h2,h3{letter-spacing:-.04em;text-wrap:balance}
+h1{font-size:clamp(2.84rem,5.25vw,4.42rem);line-height:1.035;letter-spacing:-.064em;margin:.31em 0}
+h1 em{font-style:normal;color:var(--green)}
+h2{font-size:clamp(1.7rem,3vw,2.4rem);line-height:1.16}
+h3{font-size:1.18rem;line-height:1.25;letter-spacing:-.023em}
+p{color:var(--muted)}
+.lead{font-size:1.15rem;line-height:1.53;max-width:46ch}
+.actions{margin-top:30px;flex-wrap:wrap;gap:11px}
+.btn{display:inline-flex;justify-content:center;gap:10px;padding:14px 19px;min-height:50px;border-radius:9px;font-weight:650;font-size:.94rem;line-height:1.3;text-decoration:none;transition:background .15s ease}
+.main-btn{background:var(--green);color:white}
+.main-btn:hover{color:white;background:#074535}
+.alt{border:1px solid #9aafa4;background:#fffffc}
+.alt:hover{background:#e2eee6}
+.note{font-size:.84rem;margin-top:15px;line-height:1.55}
+.note a,.links a{color:var(--green);font-weight:600}
+.panel{color:#f6faf6;background:#102e2a;border:1px solid #224a40;border-radius:20px;box-shadow:0 25px 42px -25px #0e3c36a0;overflow:hidden}
+.panel :focus-visible{outline-color:#fcdb8d}
+.panel-head,.panel-body{padding-inline:clamp(21px,2.55vw,34px)}
+.panel-head{background:#173d35;padding-block:16px;border-bottom:1px solid #376157;color:#c5e7db}
+.stamp,.inline{gap:8px}
+.stamp{display:flex;align-items:center}
+.stamp:last-child{letter-spacing:.025em;white-space:nowrap;color:var(--mint)}
+.panel-body{padding-block:26px}
+.panel h2{font-size:clamp(1.43rem,2.15vw,1.8rem);letter-spacing:-.032em}
+.panel p{color:#d2e7dc;font-size:.94rem}
+.panel ol{list-style:none;padding:0;margin:24px 0 26px}
+.panel li{padding-left:24px;position:relative}
+.panel li+li{margin-top:20px}
+.panel li:first-child:before{position:absolute;content:"";background:#52776b;width:1px;left:5px;top:11px;height:calc(100% + 20px)}
+.panel li:after{position:absolute;content:"";width:11px;height:11px;border-radius:50%;left:0;top:7px;background:var(--mint);box-shadow:0 0 0 4px #102e2a}
+.panel li:nth-child(2):after{background:#ffcf80}
+.panel .time{font-size:.8rem;margin-right:8px;color:var(--mint);letter-spacing:.01em}
+.panel li:nth-child(2) .time{color:#ffcf80}
+.panel li b{font-size:.95rem}
+.panel li p{margin-top:3px}
+.panel code{color:white}
+.next{background:#c9f3db;border-radius:10px;padding:15px 19px;color:#0c392f}
+.next .eyebrow{display:block;color:#175e4a;margin-bottom:4px}
+.next b{display:block;font-size:.98rem;line-height:1.4}
+.demo-actions{margin-top:19px;gap:14px;flex-wrap:wrap;font-size:.85rem}
+.demo-actions button{color:var(--mint);font-weight:600;min-height:31px}
+.demo-actions button:hover,.demo-actions a:hover{color:white;text-decoration:underline;text-underline-offset:4px}
+.demo-actions a{color:#d7e9de}
+#sample{margin-top:13px;border:1px solid #56796e;border-radius:7px;color:inherit;background:#173d35;padding:12px;width:100%;font:inherit;font-size:.9rem;resize:vertical}
+.workflow{border-top:1px solid var(--line);padding:clamp(42px,5.2vw,68px) 0}
+.steps{padding:0;list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5%;margin-top:31px}
+.number{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.number:after{content:"";height:1px;background:var(--line);flex:1}
+.steps p{margin-top:9px;font-size:.97rem}
+#handoff{display:grid;grid-template-columns:.94fr 1.06fr;gap:6%;padding:clamp(28px,4vw,48px);background:#e1eee6;border-radius:19px}
+#handoff h2{margin:9px 0 16px}
+#handoff p{font-size:.96rem}
+#handoff .btn{margin-top:20px}
+#handoff ol{list-style:none;counter-reset:guide;padding:0}
+#handoff li{position:relative;padding-left:43px;counter-increment:guide}
+#handoff li+li{margin-top:17px}
+#handoff li:before{content:counter(guide);display:grid;place-items:center;position:absolute;top:1px;left:0;width:29px;height:29px;border-radius:50%;color:var(--green);border:1px solid #8eada2;font:600 .88rem var(--mono)}
+#handoff li b{display:block;margin-bottom:3px}
+.faq{display:grid;grid-template-columns:1fr 2fr;gap:6%;padding:clamp(44px,6.3vw,84px) 0}
+details{border-bottom:1px solid var(--line)}
+details:first-child{border-top:1px solid var(--line)}
+summary{list-style:none;font-weight:650;display:flex;justify-content:space-between;align-items:center;gap:15px;padding:17px 0}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";font:1.34rem var(--mono);color:var(--green)}
+details[open] summary:after{content:"−"}
+details p{padding:0 12px 19px 0;font-size:.95rem;max-width:72ch}
+footer{padding:24px 0 33px;border-top:1px solid var(--line);font-size:.82rem}
+footer .row{flex-wrap:wrap}
+footer .links{display:flex;flex-wrap:wrap;gap:10px 24px}
+footer p{margin-top:12px;max-width:90ch}
+@media(min-width:1660px){html{font-size:18px}}
+@media(max-width:1110px){html{font-size:16px}.hero{gap:4%}.actions .btn{padding-inline:14px;font-size:.9rem}}
+@media(max-width:920px){.hero,.faq,#handoff{grid-template-columns:1fr;gap:28px}.hero{padding-block:45px}.hero h1{font-size:clamp(2.6rem,8vw,4.4rem)}.lead{max-width:59ch}.menu>a{display:none}.steps{grid-template-columns:1fr;gap:26px}.steps p{max-width:68ch}.number{margin-bottom:6px}.panel-body{padding-block:24px}.actions{margin-top:23px}.faq{gap:22px}}
+@media(max-width:540px){.wrap{width:90%}nav{padding:16px 0;gap:8px}.brand{gap:8px}.brand span{font-size:.72rem}.brand svg{width:33px;height:33px}.switch button{padding:10px 8px}.hero{padding:35px 0}.hero h1{font-size:clamp(2rem,10.4vw,3.25rem);margin-block:17px}.lead{font-size:1.06rem}.actions .btn,#handoff .btn{width:100%;font-size:1rem}.panel-head,.panel-body{padding-inline:18px}.panel-head{gap:10px}.panel-head .stamp{font-size:.68rem}.panel li b{display:block}.panel li+li{margin-top:17px}.panel ol{margin:19px 0}.demo-actions{gap:9px}.note{font-size:.87rem}.next{padding:14px}.steps h3{font-size:1.23rem}#handoff{padding:24px 19px}#handoff li{padding-left:38px}.label{font-size:.69rem}footer .links{gap:10px 18px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<svg aria-hidden="true" class="sprite" xmlns="http://www.w3.org/2000/svg">
+<symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></symbol>
+<symbol id="chat" viewBox="0 0 24 24"><path d="M8 5h8a5 5 0 0 1 5 5v4a5 5 0 0 1-5 5h-6l-5 3v-4a5 5 0 0 1-2-4v-4a5 5 0 0 1 5-5Z"/><path d="M8 10h8m-8 4h5"/></symbol>
+<symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M16 5V4a1 1 0 0 0-1-1H5a2 2 0 0 0-2 2v10a1 1 0 0 0 1 1h1"/></symbol>
+<symbol id="history" viewBox="0 0 24 24"><circle cx="7" cy="5" r="2.5"/><circle cx="7" cy="19" r="2.5"/><circle cx="18" cy="12" r="2.5"/><path d="M7 8v8m0-7c0 3 2 3 4 3h4"/></symbol>
+</svg>
+<nav class="wrap">
+<a href="#top" class="brand">
+<svg aria-hidden="true" viewBox="0 0 42 42" style="stroke:none"><rect width="42" height="42" rx="11" fill="#0e3f36"/><path d="M10 15H27V32H10Z" fill="#9bebc2"/><path d="M15 10H32V27H15Z" stroke="#fff" stroke-width="2" fill="#0e3f36"/></svg>
+<div><b>CL NG</b><span>Context Link Next Generation</span></div>
+</a>
+<div class="row menu">
+<a href="#start"><span lang="de">So geht’s</span><span lang="en">How it works</span></a>
+<a href="#handoff">ChatGPT</a><a href="#faq">FAQ</a>
+<div class="switch" role="group" aria-label="Sprache · Language">
+<button type="button" aria-label="Deutsch" aria-pressed="true" data-lang="de">DE</button>
+<button type="button" aria-label="English" aria-pressed="false" data-lang="en">EN</button>
+</div></div>
+</nav>
+<main class="wrap" id="top">
+<section class="hero">
+<div>
+<div class="label"><span lang="de">Lokale Checkpoints · v9.8.9</span><span lang="en">Local checkpoints · v9.8.9</span></div>
+<h1><span lang="de">Neuer Chat.<br><em>Dasselbe Projekt.</em></span><span lang="en">New chat.<br><em>Same project.</em></span></h1>
+<p class="lead"><span lang="de">CL NG merkt sich deinen letzten Arbeitsstand. Sieh, was sich seitdem geändert hat, und nimm den nächsten Schritt mit in deinen neuen KI-Chat.</span><span lang="en">CL NG keeps track of where you left off. See what changed since your last note and bring the next step into a fresh AI chat.</span></p>
+<div class="actions">
+<a href="https://github.com/emre06er69-gif/cl-ng/releases/download/v9.8.9/CL-NG-Windows-x64-9.8.9.zip" class="btn main-btn" rel="noreferrer"><svg aria-hidden="true"><use href="#download"/></svg><span lang="de">Windows-ZIP laden</span><span lang="en">Download for Windows</span></a>
+<a href="#handoff" class="btn alt"><svg aria-hidden="true"><use href="#chat"/></svg><span lang="de">In ChatGPT nutzen</span><span lang="en">Use with ChatGPT</span></a>
+</div>
+<p class="note"><span lang="de">Windows x64 · 14 Tage kostenlos · Ohne GitHub-Konto<br>App auf Deutsch, nicht digital signiert.</span><span lang="en">Windows x64 · Free 14-day trial · No GitHub account required<br>German interface. The app is unsigned.</span> <a href="https://github.com/emre06er69-gif/cl-ng/releases/download/v9.8.9/SHA256SUMS.txt" rel="noreferrer"><span lang="de">Prüfsummen</span><span lang="en">Checksums</span></a></p>
+</div>
+<aside class="panel" aria-labelledby="sample-title">
+<div class="row panel-head"><span class="stamp"><svg aria-hidden="true"><use href="#history"/></svg><span lang="de">Beispiel · Import</span><span lang="en">Example · Import</span></span><span class="stamp">Checkpoint 12</span></div>
+<div class="panel-body"><h2 id="sample-title"><span lang="de">Leerzeilen beim Import behalten</span><span lang="en">Keep blank lines on import</span></h2>
+<ol>
+<li><span class="time">09:12</span><b><span lang="de">Tests bestanden</span><span lang="en">Tests passed</span></b>
+<p><span lang="de">Die Parser-Tests liefen erfolgreich durch.</span><span lang="en">The parser test suite passed.</span></p></li>
+<li><span class="time">09:26</span><b><span lang="de">Datei geändert</span><span lang="en">File changed</span></b>
+<p><span lang="de">Seit der Änderung an <code>parser.py</code> ist kein neuer Testlauf dokumentiert.</span><span lang="en">No new test run was recorded after the change to <code>parser.py</code>.</span></p></li>
+</ol>
+<div class="next"><span class="eyebrow"><span lang="de">Vorschlag für den nächsten Schritt</span><span lang="en">Suggested next step</span></span><b><span lang="de">Änderung prüfen und den Test für Leerzeilen erneut ausführen.</span><span lang="en">Inspect the change and rerun the blank-line test.</span></b></div>
+<div class="row demo-actions"><button type="button" class="inline" id="copy-demo"><svg aria-hidden="true"><use href="#copy"/></svg><span id="copy-label" aria-live="polite"><span lang="de">Beispiel kopieren</span><span lang="en">Copy example</span></span></button>
+<a href="#handoff"><span lang="de">Im Chat ausprobieren ↓</span><span lang="en">Try it in chat ↓</span></a></div>
+<textarea id="sample" aria-label="Beispiel · Example" rows="6" readonly hidden></textarea>
+</div>
+</aside>
+</section>
+<section class="workflow" id="start">
+<h2><span lang="de">Dein erster Checkpoint</span><span lang="en">Your first checkpoint</span></h2>
+<ol class="steps">
+<li><div class="number">01 / <span lang="de">Einrichten</span><span lang="en">Set up</span></div><h3><span lang="de">Projektordner wählen</span><span lang="en">Choose a project folder</span></h3>
+<p><span lang="de">Vergleiche die SHA-256-Prüfsumme, entpacke das gesamte ZIP und öffne <b>CL-NG.exe</b>. Wähle mit <b>Ordner wählen</b> einen vertrauenswürdigen Ordner. Python brauchst du dafür nicht.</span><span lang="en">Verify the SHA-256 checksum, extract the full ZIP and open <b>CL-NG.exe</b>. Click <b>Ordner wählen</b> to select a trusted folder. No separate Python installation is needed.</span></p></li>
+<li><div class="number">02 / <span lang="de">Entwickeln</span><span lang="en">Build</span></div><h3><span lang="de">Ziel und nächsten Schritt notieren</span><span lang="en">Write down your goal and next step</span></h3>
+<p><span lang="de">Trage beides ein und wähle <b>Checkpoints starten</b>. Ändere und speichere eine Datei. Solange die Beobachtung läuft, prüft CL NG standardmäßig alle zehn Sekunden auf Änderungen.</span><span lang="en">Enter your goal under <b>Ziel</b> and your next step under <b>Nächster Schritt</b>. Click <b>Checkpoints starten</b>, then edit and save a file. While watching, CL NG checks for changes every ten seconds by default.</span></p></li>
+<li><div class="number">03 / <span lang="de">Fortsetzen</span><span lang="en">Resume</span></div><h3><span lang="de">Übergabe prüfen</span><span lang="en">Review the handoff</span></h3>
+<p><span lang="de">Speichere deinen Fortschritt und öffne <b>Übergabe prüfen</b>. Vergleiche die Notizen mit den jüngsten Änderungen. Entferne vertrauliche Angaben und kopiere den Text in deinen nächsten Chat.</span><span lang="en">Save a progress note and click <b>Übergabe prüfen</b>. Compare the notes with the latest changes. Remove confidential details and copy the reviewed text into your next chat.</span></p></li>
+</ol>
+</section>
+<section id="handoff">
+<div>
+<div class="eyebrow"><span lang="de">Eigenständiges Plugin</span><span lang="en">Standalone plugin</span></div>
+<h2><span lang="de">Übergabe an ChatGPT</span><span lang="en">Handoff to ChatGPT</span></h2>
+<p><span lang="de">Lass ChatGPT eine Übergabe prüfen und einen nächsten Schritt vorschlagen. Zum Ausprobieren reicht das Beispiel oben. Das Plugin hat keinen Zugriff auf deinen Rechner oder dein Journal.</span><span lang="en">Ask ChatGPT to review a handoff and suggest a next step. Try the example above without installing the Windows app. The plugin cannot access your computer or journal.</span></p>
+<a href="https://github.com/emre06er69-gif/cl-ng/releases/download/v9.8.9/CL-NG-Handoff-9.8.9.zip" class="btn main-btn" rel="noreferrer"><svg aria-hidden="true"><use href="#download"/></svg><span lang="de">ChatGPT-Plugin laden</span><span lang="en">Download ChatGPT plugin</span></a>
+</div>
+<ol>
+<li><b><span lang="de">ZIP manuell importieren</span><span lang="en">Import the ZIP manually</span></b><p><span lang="de">Öffne in ChatGPT im Web <strong>Plugins</strong> und wähle die Option zum Hinzufügen einer ZIP-Datei. Importiere die unveränderte ZIP. Die Funktion kann eine Freigabe im Workspace erfordern.</span><span lang="en">On ChatGPT web, choose <strong>Plugins → Add ZIP file</strong> if available. Import the ZIP as downloaded. You may need permission from your workspace.</span></p></li>
+<li><b><span lang="de">Geprüften Text einfügen</span><span lang="en">Paste the reviewed text</span></b><p><span lang="de">Wähle im neuen Chat <strong>Context Link Next Generation</strong> aus. Füge die Übergabe ein und frage „Was soll ich zuerst prüfen?“ Ohne Plugin-Import kannst du den Text direkt im Chat verwenden.</span><span lang="en">Choose <strong>Context Link Next Generation</strong> in a new chat. Paste the handoff and ask “What should I check first?” If ZIP import is unavailable, you can still paste the text directly into a chat.</span></p></li>
+<li><b><span lang="de">Selbst entscheiden und speichern</span><span lang="en">Review and save</span></b><p><span lang="de">Prüfe den Vorschlag am Projekt und speichere ihn selbst in CL NG. Für Plugin-Updates musst du die neue Version erneut importieren.</span><span lang="en">Check the suggestion against the project and save it yourself in CL NG. To update the plugin, import the new ZIP manually.</span></p></li>
+</ol>
+</section>
+<section class="faq" id="faq">
+<h2><span lang="de">Gut zu wissen</span><span lang="en">Before you start</span></h2>
+<div>
+<details><summary><span lang="de">Was passiert nach 14 Tagen?</span><span lang="en">What happens after 14 days?</span></summary><p><span lang="de">Die Testzeit beginnt beim ersten Start der Windows-App und gilt für alle Ordner im selben Windows-Profil. Danach kannst du bestehende Einträge weiterhin lesen und exportieren. Neue Checkpoints sind gesperrt. Es erfolgt keine automatische Abbuchung.</span><span lang="en">The Windows trial starts at first launch and covers all folders in the same Windows profile. After the trial you can still read and export existing records. New checkpoints are disabled. There is no automatic charge.</span></p></details>
+<details><summary><span lang="de">Brauche ich Git oder GitHub?</span><span lang="en">Do I need Git or GitHub?</span></summary><p><span lang="de">Für gewöhnliche Ordner brauchst du weder Git noch ein GitHub-Konto. Bei einem vorhandenen Git-Projekt muss Git installiert sein und ein erster Commit vorliegen.</span><span lang="en">An ordinary folder requires neither Git nor a GitHub account. An existing Git repository requires Git installed locally and an initial commit.</span></p></details>
+<details><summary><span lang="de">Kann ich alle Dateien wiederherstellen?</span><span lang="en">Can I restore all my files?</span></summary><p><span lang="de">Ein Checkpoint hält deinen Arbeitskontext fest. Nur wenn du Quellkopien aktivierst, sichert CL NG zusätzlich ausgewählte geeignete Dateien. Diese Kopien liegen lokal und unverschlüsselt im Windows-Profil. Bewahre eine vollständige Sicherung separat auf.</span><span lang="en">A checkpoint records project context. If you opt into source copies, CL NG also stores selected eligible files locally, unencrypted, in your Windows profile. Keep a separate full backup.</span></p></details>
+<details><summary><span lang="de">Wie lange läuft die Beobachtung?</span><span lang="en">How long does monitoring last?</span></summary><p><span lang="de">Standardmäßig läuft sie eine Stunde. Prüfe bei langen Sitzungen den angezeigten Status. Mehrere Änderungen können im selben Intervall zusammenfallen. Bestimmte Pfade und größere Dateien werden ausgelassen.</span><span lang="en">The default is one hour. Check the displayed status during long sessions. Several edits can fall within one interval. Some paths and larger files are excluded.</span></p></details>
+<details><summary><span lang="de">Welche Daten verlassen meinen Rechner?</span><span lang="en">What data leaves my computer?</span></summary><p><span lang="de">Die Windows-App speichert Notizen und Dateiinformationen lokal. Du entscheidest, welche Texte du in einen Chat einfügst. Dort gelten die Bedingungen deines Anbieters und die Workspace-Einstellungen. Entferne vorab Zugangsdaten, private Pfade und personenbezogene Angaben.</span><span lang="en">The Windows app stores notes and file information locally. You choose which text to paste into a chat. Your provider’s terms and workspace settings apply there. Remove credentials, private paths and personal information before sharing.</span></p></details>
+</div></section>
+</main>
+<footer class="wrap">
+<div class="row"><strong>Context Link Next Generation (CL NG) · 9.8.9</strong>
+<div class="links"><a rel="noreferrer" href="https://github.com/emre06er69-gif/cl-ng"><span lang="de">Anleitung</span><span lang="en">Guide</span></a><a rel="noreferrer" href="https://github.com/emre06er69-gif/cl-ng/blob/main/PRIVACY.md"><span lang="de">Datenschutz und Bedingungen</span><span lang="en">Privacy and terms</span></a><a rel="noreferrer" href="https://github.com/emre06er69-gif/cl-ng/issues/new">Support</a></div></div>
+<p><span lang="de">GitHub-Meldungen sind öffentlich. Verwende nur erfundene Beispiele. CL NG ist ein unabhängiges Produkt. Der Plugin-Download erfolgt direkt über GitHub, ohne offiziellen Verzeichniseintrag.</span><span lang="en">GitHub issues are public. Use synthetic examples only. CL NG is independent of OpenAI. The plugin is a direct GitHub download with no official directory listing.</span></p>
+</footer>
+<script>
+(() => {
+  const de = {
+    title: document.title,
+    description: document.querySelector('meta[name=description]').content,
+    copy: 'Beispiel kopieren', done: 'Beispiel kopiert', manual: 'Text zum Kopieren markiert',
+    example: 'Bitte prüfe diese CL-NG-Übergabe. Was muss ich vor der Fortsetzung überprüfen? Schlage einen nächsten Schritt vor.\n\nCheckpoint 12 · Ziel ist es, Leerzeilen beim Import zu behalten.\n09:12 · Parser-Tests bestanden.\n09:26 · parser.py geändert. Seitdem ist kein weiterer Testlauf dokumentiert.'
+  };
+  const en = {
+    title: 'CL NG · Context Link Next Generation — New chat. Same project.',
+    description: 'Local project checkpoints for Windows x64. Try Context Link Next Generation (CL NG) for 14 days and bring your reviewed handoff into ChatGPT.',
+    copy: 'Copy example', done: 'Example copied', manual: 'Text selected for copying',
+    example: 'Review this CL NG handoff. What should I verify first? Suggest a next step.\n\nCheckpoint 12 · Goal is to keep blank lines on import.\n09:12 · Parser tests passed.\n09:26 · parser.py changed. No further test run was recorded.'
+  };
+  const label = document.getElementById('copy-label');
+  const sample = document.getElementById('sample');
+  const buttons = document.querySelectorAll('[data-lang]');
+  let strings, timer;
+  function show(language) {
+    clearTimeout(timer);
+    strings = language === 'en' ? en : de;
+    document.documentElement.lang = language;
+    document.title = strings.title;
+    document.querySelector('meta[name=description]').content = strings.description;
+    buttons.forEach(button => button.setAttribute('aria-pressed',String(button.dataset.lang === language)));
+    label.textContent = strings.copy;
+    sample.hidden = true;
+    sample.value = strings.example;
+  }
+  buttons.forEach(button => button.addEventListener('click', () => show(button.dataset.lang)));
+  show(location.hash === '#en' || new URLSearchParams(location.search).get('lang') === 'en' ? 'en' : 'de');
+  document.getElementById('copy-demo').addEventListener('click', async () => {
+    clearTimeout(timer);
+    const current = strings;
+    try {
+      await navigator.clipboard.writeText(current.example);
+      if (current !== strings) return;
+      sample.hidden = true;
+      label.textContent = current.done;
+      timer = setTimeout(() => { label.textContent = strings.copy; }, 2600);
+    } catch {
+      if (current !== strings) return;
+      sample.hidden = false;
+      sample.focus();
+      sample.select();
+      label.textContent = current.manual;
+    }
+  });
+})();
+</script>
+</body>
+</html>
