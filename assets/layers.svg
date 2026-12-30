@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36"><defs><linearGradient id="copper" x1="0" x2="0.35" y1="0" y2="1"><stop stop-color="#ffbf8b"/><stop offset="1" stop-color="#f27032"/></linearGradient></defs>
+      <path fill="url(#copper)" d="m18 1.8 17.2 9L18 19.9.8 10.8Z"/>
+      <path fill="#f57b39" d="M1 15.1 18 24l17-8.9v4.3l-17 9-17-9Z"/>
+      <path fill="#b84a1e" d="M1 23.3 18 32l17-8.7v3.9L18 36 1 27.2Z" transform="translate(0 -1)"/>
+    </svg>
