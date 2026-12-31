@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="de">
+<html lang="de" data-site="de">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -9,18 +9,36 @@
 
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
   <link rel="canonical" href="https://emre06er69-gif.github.io/cl-ng/">
-  <meta property="og:title" content="Context Link Next Generation (CL NG)">
-  <meta property="og:description" content="Neuer Chat. Dasselbe Projekt. Lokale Checkpoints für die Softwareentwicklung mit KI.">
-  <meta property="og:image" content="https://emre06er69-gif.github.io/cl-ng/assets/checkpoint-stack.webp">
+  <link rel="alternate" hreflang="de" href="https://emre06er69-gif.github.io/cl-ng/">
+  <link rel="alternate" hreflang="en" href="https://emre06er69-gif.github.io/cl-ng/en/">
+  <link rel="alternate" hreflang="x-default" href="https://emre06er69-gif.github.io/cl-ng/">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://emre06er69-gif.github.io/cl-ng/">
+  <meta property="og:site_name" content="Context Link Next Generation">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:title" content="CL NG · Neuer Chat. Dasselbe Projekt.">
+  <meta property="og:description" content="Mit CL NG sicherst du lokale Checkpoints, prüfst Codeänderungen und übergibst den nächsten Schritt an ChatGPT oder Codex. 14 Tage für Windows testen.">
+  <meta property="og:image" content="https://emre06er69-gif.github.io/cl-ng/assets/social-de.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="CL NG für ChatGPT und Codex. Das Control Center zeigt den nächsten Schritt für das Beispielprojekt Atlas.">
+  <meta name="twitter:card" content="summary_large_image">
 
-  <meta name="description" content="Context Link Next Generation (CL NG) speichert lokale Checkpoints, zeigt Änderungen am Code und bereitet deine nächste KI-Sitzung vor. 14 Tage für Windows testen.">
-  <title>CL NG · Context Link Next Generation — Neuer Chat. Dasselbe Projekt.</title>
+  <meta name="twitter:creator" content="@emre_er0669">
+
+  <meta name="twitter:title" content="CL NG · Neuer Chat. Dasselbe Projekt.">
+  <meta name="twitter:description" content="Mit CL NG sicherst du lokale Checkpoints, prüfst Codeänderungen und übergibst den nächsten Schritt an ChatGPT oder Codex. 14 Tage für Windows testen.">
+  <meta name="twitter:image" content="https://emre06er69-gif.github.io/cl-ng/assets/social-de.png">
+  <meta name="twitter:image:alt" content="CL NG für ChatGPT und Codex. Das Control Center zeigt den nächsten Schritt für das Beispielprojekt Atlas.">
+
+  <meta name="description" content="Mit CL NG sicherst du lokale Checkpoints, prüfst Codeänderungen und übergibst den nächsten Schritt an ChatGPT oder Codex. 14 Tage für Windows testen.">
+  <title>CL NG · Neuer Chat. Dasselbe Projekt.</title>
   <link rel="icon" href="assets/layers.svg" type="image/svg+xml">
   <link rel="preload" href="assets/geist-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/start.css?v=10-landing-1">
-  <script defer src="assets/start.js"></script>
+  <link rel="stylesheet" href="assets/start.css?v=10-launch-1">
+  <script defer src="assets/start.js?v=10-launch-1"></script>
 </head>
 <body id="top">
 <a class="skip" href="#main"><span lang="de">Zum Inhalt</span><span lang="en">Skip to content</span></a>
@@ -33,7 +51,7 @@
       <path fill="#b84a1e" d="M1 23.3 18 32l17-8.7v3.9L18 36 1 27.2Z" transform="translate(0 -1)"/>
     </symbol>
     <symbol id="windows" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M2 2h9.2v9.2H2zm10.8 0H22v9.2h-9.2zM2 12.8h9.2V22H2zm10.8 0H22V22h-9.2z"/></symbol>
-    <symbol id="play" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.4"/><path d="m10 8.5 5.4 3.5-5.4 3.5Z" fill="currentColor" stroke-width="1"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="M12 4v16m-7-7 7 7 7-7"/></symbol>
     <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
     <symbol id="external" viewBox="0 0 24 24"><path d="M6 18 18 6M6.5 6H18v11.5"/></symbol>
     <symbol id="menu" viewBox="0 0 24 24"><path d="M3 8h18M3 16h18"/></symbol>
@@ -58,11 +76,14 @@
     <a class="brand" href="#top" aria-label="CL NG · Context Link Next Generation"><svg class="icon i-brand" aria-hidden="true"><use href="#brand"/></svg>CL NG</a>
     <nav id="links" aria-label="Navigation">
       <a href="#start"><span lang="de">So funktioniert’s</span><span lang="en">How it works</span></a>
-      <a href="#handoff">ChatGPT<span class="nav-extra"><span lang="de">‑Plugin</span><span lang="en"> plugin</span></span></a>
+      <a href="#handoff">ChatGPT &amp; Codex</a>
       <a href="#faq">FAQ</a>
 
     </nav>
     <div class="tools">
+
+      <noscript><a class="lang-link" href="en/">English</a></noscript>
+
       <div class="locale" role="group" aria-label="Sprache · Language">
         <button data-lang="de" aria-label="Deutsch" aria-pressed="true">DE</button>
         <span aria-hidden="true">/</span>
@@ -81,42 +102,42 @@
     <div class="pitch">
       <div class="eyebrow"><span class="release">V10.0.0</span><span>Context Link Next Generation</span></div>
       <h1 id="headline"><span lang="de">Neuer Chat.</span><span lang="en">New chat.</span><br><span class="continuation"><span lang="de">Dasselbe Projekt</span><span lang="en">Same project</span></span><span class="period">.</span></h1>
-      <p class="lead"><span lang="de">CL NG speichert deinen Entwicklungsstand lokal. Prüfe, was sich seit dem letzten Checkpoint geändert hat, und arbeite im nächsten KI-Chat weiter.</span><span lang="en">CL NG saves your development progress locally. See what changed since your last checkpoint and pick up where you left off in your next AI chat.</span></p>
+      <p class="lead"><span lang="de">CL NG speichert deinen Entwicklungsstand lokal. Prüfe, was sich seit dem letzten Checkpoint geändert hat, und arbeite mit ChatGPT oder Codex weiter.</span><span lang="en">CL NG saves your progress locally. See what changed since your last checkpoint and pick up where you left off in ChatGPT or Codex.</span></p>
       <div class="actions">
 
-        <a class="btn primary" href="https://github.com/emre06er69-gif/cl-ng/releases/download/v10.0.0/CL-NG-Windows-x64-10.0.0.zip" rel="noreferrer"><svg class="icon i-windows" aria-hidden="true"><use href="#windows"/></svg><span lang="de">Für Windows laden</span><span lang="en">Get for Windows</span></a>
+        <a class="btn primary" href="https://github.com/emre06er69-gif/cl-ng/releases/download/v10.0.0/CL-NG-Windows-x64-10.0.0.zip" rel="noreferrer" aria-describedby="file-info"><svg class="icon i-windows" aria-hidden="true"><use href="#windows"/></svg><span lang="de">Windows-ZIP laden</span><span lang="en">Get Windows ZIP</span></a>
 
-        <a class="btn quiet" href="#start"><svg class="icon i-play" aria-hidden="true"><use href="#play"/></svg><span lang="de">Demo ansehen</span><span lang="en">View demo</span></a>
+        <a class="btn quiet" href="#start"><span lang="de"><span class="long-label">Beispiel ausprobieren</span><span class="short-label">Ausprobieren</span></span><span lang="en">Try the example</span><svg class="icon" aria-hidden="true"><use href="#down"/></svg></a>
       </div>
       <div class="meta">
 
-        <span>Windows x64</span><span><span lang="de">14 Tage kostenlos</span><span lang="en">Free 14-day trial</span></span><a href="#download-info"><span lang="de">Download-Info</span><span lang="en">Download details</span></a>
+        <span id="file-info">Windows x64 · <span lang="de">15,8 MB</span><span lang="en">15.8 MB</span></span><span><span lang="de">14 Tage gratis</span><span lang="en">14 days free</span></span><a href="#download-info"><span lang="de">Erster Start</span><span lang="en">First launch</span></a>
 
       </div>
     </div>
   </section>
   <section class="shell benefits" aria-label="CL NG">
     <div><svg class="icon i-shield" aria-hidden="true"><use href="#shield"/></svg><div><h2><span lang="de">Lokal &amp; privat</span><span lang="en">Local &amp; private</span></h2><p><span lang="de">Dein Journal bleibt auf deinem PC.</span><span lang="en">Your journal stays on your PC.</span></p></div></div>
-    <div><svg class="icon i-watch" aria-hidden="true"><use href="#watch"/></svg><div><h2><span lang="de">Automatische Checkpoints</span><span lang="en">Automatic checkpoints</span></h2><p><span lang="de">Während du am Code arbeitest.</span><span lang="en">While you work on your code.</span></p></div></div>
+    <div><svg class="icon i-watch" aria-hidden="true"><use href="#watch"/></svg><div><h2><span lang="de">Änderungen beobachten</span><span lang="en">Watch for changes</span></h2><p><span lang="de">Auf Wunsch eine Stunde lang.</span><span lang="en">Opt in for one hour at a time.</span></p></div></div>
     <div><svg class="icon i-branch" aria-hidden="true"><use href="#branch"/></svg><div><h2><span lang="de">Mit und ohne Git</span><span lang="en">With or without Git</span></h2><p><span lang="de">Kein GitHub-Konto erforderlich.</span><span lang="en">No GitHub account required.</span></p></div></div>
   </section>
   <section class="shell feature" id="start" aria-labelledby="how">
     <div class="feature-title">
-      <div class="kicker"><span lang="de">Interaktive Demo</span><span lang="en">Interactive demo</span></div>
+      <div class="kicker"><span lang="de">Interaktives Beispiel</span><span lang="en">Interactive example</span></div>
       <h2 class="section-title" id="how"><span lang="de">Zurück in den Code.</span><span lang="en">Back to your code.</span></h2>
       <noscript><p><span lang="de">Aktiviere JavaScript für den interaktiven Abgleich und die Beispielübergabe.</span><span lang="en">Enable JavaScript to compare changes and copy the sample handoff.</span></p></noscript>
       <div class="steps" role="group" aria-label="Demo">
         <button id="step-1" aria-controls="screen-1" aria-pressed="true"><span class="num">01</span><span class="step-copy"><b><span lang="de">Checkpoint setzen</span><span lang="en">Save a checkpoint</span></b><span><span lang="de">Halte Ziel, Fortschritt und nächsten Schritt für dein Projekt fest.</span><span lang="en">Record your goal, progress and next step.</span></span></span></button>
-        <button id="step-2" aria-controls="screen-2" aria-pressed="false"><span class="num">02</span><span class="step-copy"><b><span lang="de">Änderungen abgleichen</span><span lang="en">Compare changes</span></b><span><span lang="de">Prüfe, was sich seit dem letzten erfolgreichen Test geändert hat.</span><span lang="en">See what changed since the last passing test.</span></span></span></button>
+        <button id="step-2" aria-controls="screen-2" aria-pressed="false"><span class="num">02</span><span class="step-copy"><b><span lang="de">Änderungen abgleichen</span><span lang="en">Compare changes</span></b><span><span lang="de">Vergleiche den Ordner mit dem letzten Checkpoint. Welche Dateien haben sich seit dem Test geändert?</span><span lang="en">Compare your folder with the last checkpoint. Which files changed after the test?</span></span></span></button>
         <button id="step-3" aria-controls="screen-3" aria-pressed="false"><span class="num">03</span><span class="step-copy"><b><span lang="de">Im Chat fortsetzen</span><span lang="en">Resume in chat</span></b><span><span lang="de">Prüfe die Übergabe und kopiere sie in den KI-Chat deiner Wahl.</span><span lang="en">Review the handoff and copy it to your AI chat of choice.</span></span></span></button>
       </div>
     </div>
     <div class="demo">
       <div class="window-head">
-        <span><svg class="icon i-brand" aria-hidden="true"><use href="#brand"/></svg>Control Center</span><span class="example"><span lang="de">Beispielprojekt</span><span lang="en">Sample project</span></span>
+        <span><svg class="icon i-brand" aria-hidden="true"><use href="#brand"/></svg>Control Center</span><span class="example"><span lang="de">Beispiel</span><span lang="en">Example</span></span>
       </div>
       <div class="scene">
-        <div class="project"><strong>Atlas</strong><span><svg class="icon i-branch" aria-hidden="true"><use href="#branch"/></svg>main</span><span class="checkpoint"><svg class="icon i-smallstack" aria-hidden="true"><use href="#smallstack"/></svg>Checkpoint #12</span></div>
+        <div class="project"><strong>Atlas</strong><span><svg class="icon i-branch" aria-hidden="true"><use href="#branch"/></svg>main</span><span class="checkpoint"><svg class="icon i-smallstack" aria-hidden="true"><use href="#smallstack"/></svg>Checkpoint #2</span></div>
         <div id="screen-1" class="screen" role="group" aria-labelledby="step-1">
           <h3><span lang="de">Leerzeilen beim Import behalten</span><span lang="en">Preserve blank lines on import</span></h3>
           <div class="timeline">
@@ -132,7 +153,7 @@
             <code>− rows = [r for r in lines if r]</code>
             <code>+ rows = list(lines)</code>
           </div>
-          <p><span lang="de">Der letzte Test lief vor der Änderung. Prüfe den Import erneut.</span><span lang="en">The last test predates this edit. Run the import test again.</span></p>
+          <p><span lang="de">Seit Checkpoint #2 hat sich parser.py geändert. Der bestandene Test gilt für die frühere Fassung. Prüfe den Import erneut.</span><span lang="en">The file parser.py changed after checkpoint #2. The passing test covers the earlier version. Run the import test again.</span></p>
           <button class="btn quiet next" data-next="3"><span lang="de">Fortsetzen</span><span lang="en">Resume</span><svg class="icon i-arrow" aria-hidden="true"><use href="#arrow"/></svg></button>
         </div>
         <div id="screen-3" class="screen" role="group" aria-labelledby="step-3" hidden>
@@ -147,23 +168,59 @@
       </div>
     </div>
   </section>
+  <section class="shell product-shots" aria-labelledby="gallery-title">
+    <div class="shots-title">
+      <h2 id="gallery-title">Control Center</h2>
+      <p><span lang="de">Originalaufnahmen aus der Windows-App · Beispielprojekt Atlas</span><span lang="en">Windows app screenshots · Atlas sample project · German interface</span></p>
+    </div>
+    <div class="gallery">
+      <a href="assets/control-center.png">
+        <img src="assets/control-center.png" width="1440" height="850" alt="" loading="lazy" decoding="async">
+        <span><span lang="de">Übersicht mit nächstem Schritt</span><span lang="en">Overview and next step</span><svg class="icon" aria-hidden="true"><use href="#external"/></svg></span>
+      </a>
+      <a href="assets/compare.png">
+        <img src="assets/compare.png" width="1440" height="850" alt="" loading="lazy" decoding="async">
+        <span><span lang="de">Geänderte Datei erkennen</span><span lang="en">Find the changed file</span><svg class="icon" aria-hidden="true"><use href="#external"/></svg></span>
+      </a>
+      <a href="assets/resume.png">
+        <img src="assets/resume.png" width="1440" height="850" alt="" loading="lazy" decoding="async">
+        <span><span lang="de">Übergabe prüfen</span><span lang="en">Review the handoff</span><svg class="icon" aria-hidden="true"><use href="#external"/></svg></span>
+      </a>
+    </div>
+    <dialog aria-labelledby="shot-caption">
+      <button type="button" class="dismiss"><span lang="de">Schließen</span><span lang="en">Close</span><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button>
+      <img width="1440" height="850" alt="">
+      <a id="shot-caption" rel="noreferrer"></a>
+    </dialog>
+  </section>
   <div id="public" class="shell">
     <section class="plugin" id="handoff" aria-labelledby="plugin-title">
       <div class="plugin-text">
-        <div class="kicker"><span lang="de">ChatGPT-Plugin</span><span lang="en">ChatGPT plugin</span></div>
+        <div class="kicker"><span lang="de">ChatGPT &amp; Codex</span><span lang="en">ChatGPT &amp; Codex</span></div>
         <h2 class="section-title" id="plugin-title"><span lang="de">Dein Kontext kommt mit.</span><span lang="en">Bring your context along.</span></h2>
-        <p><span lang="de">Lass ChatGPT die Übergabe prüfen und den nächsten Schritt vorschlagen. Du wählst aus, welchen Text du teilst. Das Plugin hat keinen Zugriff auf deine Dateien oder dein Journal.</span><span lang="en">Ask ChatGPT to review the handoff and suggest a next step. You choose which text to share. The plugin cannot access your files or journal.</span></p>
-        <a class="btn quiet" href="https://github.com/emre06er69-gif/cl-ng/releases/download/v10.0.0/CL-NG-Handoff-10.0.0.zip" rel="noreferrer"><svg class="icon i-download" aria-hidden="true"><use href="#download"/></svg><span lang="de">Plugin-ZIP laden</span><span lang="en">Download plugin ZIP</span></a>
+        <p><span lang="de">Du entscheidest, was du teilst. Kopiere die geprüfte Übergabe in ChatGPT oder Codex. Der optionale Skill arbeitet nur mit dem eingefügten Text. Er hat keinen eigenen Zugriff auf Dateien oder Journal und synchronisiert nichts im Hintergrund.</span><span lang="en">You control what you share. Paste a reviewed handoff into ChatGPT or Codex. The optional skill works only with the text you provide. It has no file or journal access of its own and performs no background sync.</span></p>
+        <a class="btn quiet" href="https://github.com/emre06er69-gif/cl-ng/releases/download/v10.0.0/CL-NG-Handoff-10.0.0.zip" rel="noreferrer"><svg class="icon i-download" aria-hidden="true"><use href="#download"/></svg><span lang="de">ChatGPT-ZIP laden</span><span lang="en">Get ChatGPT ZIP</span></a>
+        <details class="instructions" id="codex">
+          <summary><span lang="de">In Codex installieren</span><span lang="en">Install in Codex</span><svg class="icon i-plus" aria-hidden="true"><use href="#plus"/></svg></summary>
+          <p><span lang="de">Für die Codex-CLI mit Plugin-Unterstützung. Prüfe zuerst den <a href="https://github.com/emre06er69-gif/cl-ng/blob/v10.0.0/plugin-handoff/skills/cl-ng-handoff/SKILL.md">Skill der Version 10.0.0</a>. Die Befehle fügen den Katalog und das Plugin hinzu.</span><span lang="en">For the Codex CLI with plugin support. Review the <a href="https://github.com/emre06er69-gif/cl-ng/blob/v10.0.0/plugin-handoff/skills/cl-ng-handoff/SKILL.md">version 10.0.0 skill</a> first. These commands add the marketplace and the plugin.</span></p>
+          <div class="snippet">
+            <pre tabindex="0"><code id="install-code">codex plugin marketplace add emre06er69-gif/cl-ng --ref v10.0.0
+codex plugin add cl-ng-handoff@cl-ng-tools</code></pre>
+            <button type="button" class="inline" data-copy="install-code" aria-describedby="install-code" hidden><svg class="icon" aria-hidden="true"><use href="#copy"/></svg><span lang="de">Kopieren</span><span lang="en">Copy</span></button>
+            <span class="copy-status" role="status"></span>
+          </div>
+        </details>
       </div>
       <ol class="guide">
-        <li><div><svg class="icon i-puzzle" aria-hidden="true"><use href="#puzzle"/></svg></div><div><b><span lang="de">Plugin importieren</span><span lang="en">Import the plugin</span></b><p><span lang="de">Füge die ZIP in ChatGPT unter „Plugins“ hinzu, sofern die Funktion freigeschaltet ist. Für Updates importiere die neue ZIP erneut.</span><span lang="en">Add the ZIP under Plugins in ChatGPT if available. Import the new ZIP again to update.</span></p></div></li>
+        <li><div><svg class="icon i-puzzle" aria-hidden="true"><use href="#puzzle"/></svg></div><div><b><span lang="de">Optionales Plugin</span><span lang="en">Optional plugin</span></b><p><span lang="de">Importiere die ZIP in ChatGPT im Web unter „Plugins“, sofern freigeschaltet. Für Codex nutze die Installationsbefehle. Auch ohne Plugin kannst du Text einfügen.</span><span lang="en">If available, import the ZIP under Plugins in ChatGPT on the web. Use the install commands for Codex. You can also paste text without the plugin.</span></p></div></li>
         <li><div><svg class="icon i-copy" aria-hidden="true"><use href="#copy"/></svg></div><div><b><span lang="de">Übergabe einfügen</span><span lang="en">Paste your handoff</span></b><p><span lang="de">Wähle „Context Link Next Generation“ im neuen Chat. Entferne vertrauliche Angaben, bevor du den Text einfügst.</span><span lang="en">Select Context Link Next Generation in a new chat. Remove sensitive details before pasting.</span></p></div></li>
         <li><div><svg class="icon i-chats" aria-hidden="true"><use href="#chats"/></svg></div><div><b><span lang="de">Vorschlag prüfen</span><span lang="en">Review the suggestion</span></b><p><span lang="de">Frage „Was soll ich zuerst prüfen?“ und gleiche die Antwort mit dem Projekt ab. Speichere den neuen Stand in CL NG.</span><span lang="en">Ask “What should I check first?” Verify the answer against the project and save your next checkpoint in CL NG.</span></p></div></li>
       </ol>
     </section>
-    <div id="download-info" class="download-row">
-      <div><svg class="icon i-windows" aria-hidden="true"><use href="#windows"/></svg><div><h2>CL NG · V10.0.0 <span>Windows x64</span></h2>
-        <p><span lang="de">14 Tage kostenlos. Die Windows-App ist auf Deutsch und nicht digital signiert.</span><span lang="en">Free 14-day trial. The Windows app is in German and is unsigned.</span></p>
+    <section id="download-info" aria-labelledby="download-title">
+    <div class="download-row">
+      <div><svg class="icon i-windows" aria-hidden="true"><use href="#windows"/></svg><div><h2 id="download-title">CL NG · V10.0.0 <span>Windows x64 · ZIP · <span lang="de">15,8 MB</span><span lang="en">15.8 MB</span></span></h2>
+        <p><span lang="de">14 Tage kostenlos. Die Windows-App ist auf Deutsch und nicht digital signiert. <a href="#trial">Was gilt danach?</a></span><span lang="en">Free 14-day trial. The Windows app is in German and is unsigned. <a href="#trial">What happens next?</a></span></p>
       </div></div>
       <div class="download-tools">
         <a class="inline" href="https://github.com/emre06er69-gif/cl-ng/releases/download/v10.0.0/SHA256SUMS.txt" rel="noreferrer"><span lang="de">Prüfsummen</span><span lang="en">Checksums</span><svg class="icon i-download" aria-hidden="true"><use href="#download"/></svg></a>
@@ -172,6 +229,23 @@
 
       </div>
     </div>
+    <div class="launch">
+      <div>
+        <h3><span lang="de">Erster Start</span><span lang="en">First launch</span></h3>
+        <p><span lang="de">Entpacke die ZIP vollständig und öffne <b>CL-NG.exe</b>. Das Control Center startet im Browser auf deinem PC.</span><span lang="en">Extract the entire ZIP and open <b>CL-NG.exe</b>. The Control Center opens locally in your browser.</span></p>
+        <p><span lang="de">Windows SmartScreen kann bei dieser unsignierten App eine Warnung anzeigen. Lass den Schutz aktiv. Prüfe die Quelle und die Prüfsumme. Starte die App bei Zweifeln oder abweichender Prüfsumme nicht.</span><span lang="en">Windows SmartScreen may warn about this unsigned app. Keep protections enabled. Verify the source and checksum. If in doubt or if the hash differs, do not run the app.</span></p>
+      </div>
+      <details class="instructions">
+        <summary><span lang="de">SHA-256 mit PowerShell prüfen</span><span lang="en">Verify SHA-256 in PowerShell</span><svg class="icon i-plus" aria-hidden="true"><use href="#plus"/></svg></summary>
+        <p><span lang="de">Öffne PowerShell im Downloadordner. Vergleiche den vollständigen Hash mit der Windows-Zeile in <b>SHA256SUMS.txt</b> aus dem Release.</span><span lang="en">Open PowerShell in your download folder. Compare the entire hash with the Windows entry in <b>SHA256SUMS.txt</b> from the release.</span></p>
+          <div class="snippet">
+            <pre tabindex="0"><code id="hash-code">Get-FileHash .\CL-NG-Windows-x64-10.0.0.zip -Algorithm SHA256</code></pre>
+            <button type="button" class="inline" data-copy="hash-code" aria-describedby="hash-code" hidden><svg class="icon" aria-hidden="true"><use href="#copy"/></svg><span lang="de">Kopieren</span><span lang="en">Copy</span></button>
+            <span class="copy-status" role="status"></span>
+          </div>
+      </details>
+    </div>
+    </section>
   </div>
 
   <section id="faq" class="faq shell" aria-labelledby="answers">
@@ -185,13 +259,13 @@
         <summary><span lang="de">Wie starte ich mein erstes Projekt?</span><span lang="en">How do I start a project?</span><svg class="icon i-plus" aria-hidden="true"><use href="#plus"/></svg></summary>
         <p><span lang="de">Vergleiche die SHA-256-Prüfsumme, entpacke die ZIP vollständig und starte <b>CL-NG.exe</b>. Das Control Center öffnet sich im Browser. Wähle <b>Neues Projekt</b> und <b>Projektordner wählen</b>. Trage Ziel und nächsten Schritt ein. Mit <b>Checkpoint speichern</b> sicherst du deinen ersten Stand. Für die Windows-ZIP brauchst du keine separate Python-Installation.</span><span lang="en">Verify the SHA-256 checksum, extract the entire ZIP and run <b>CL-NG.exe</b>. The local Control Center opens in your browser. Select <b>Neues Projekt</b> (new project) and <b>Projektordner wählen</b> (choose folder). Enter a goal and next step. Click <b>Checkpoint speichern</b> to save. No separate Python installation is needed for the Windows ZIP.</span></p>
       </details>
-      <details>
+      <details id="trial">
         <summary><span lang="de">Was passiert nach 14 Tagen?</span><span lang="en">What happens after 14 days?</span><svg class="icon i-plus" aria-hidden="true"><use href="#plus"/></svg></summary>
-        <p><span lang="de">Die 14 Tage beginnen beim ersten lokalen Start und gelten für alle Ordner im selben Windows-Profil. Danach sind neue Checkpoints gesperrt. Du kannst weiterhin lesen, Übergaben öffnen, exportieren und zuvor geschützte Dateien wiederherstellen. Die Testversion bietet keinen Kauf an. Es gibt keine automatische Abbuchung.</span><span lang="en">The trial starts on first launch and applies to all folders in that Windows profile. After 14 days you can still read, open handoffs, export and recover previously protected files. New checkpoints are locked. The trial has no purchase flow or automatic charge.</span></p>
+        <p><span lang="de">Die 14 Tage beginnen beim ersten lokalen Start und gelten für alle Ordner im selben Windows-Profil. Danach sind neue Checkpoints gesperrt. Du kannst weiterhin lesen, Übergaben öffnen, exportieren und zuvor geschützte Dateien wiederherstellen. Für neue Checkpoints nach der Testzeit ist künftig eine Lizenz vorgesehen. Die Freischaltung ist in Vorbereitung. Diese Testversion bietet noch keinen Kauf an. Es gibt keine automatische Abbuchung.</span><span lang="en">The trial starts on first launch and applies to all folders in that Windows profile. After 14 days you can still read, open handoffs, export and recover previously protected files. New checkpoints are locked. We plan to offer a license for new checkpoints after the trial. Activation is in development. This build has no purchase option or automatic charge.</span></p>
       </details>
       <details>
         <summary><span lang="de">Wie funktioniert die automatische Erkennung?</span><span lang="en">How does change detection work?</span><svg class="icon i-plus" aria-hidden="true"><use href="#plus"/></svg></summary>
-        <p><span lang="de">Öffne <b>Fortsetzen</b> und wähle <b>Änderungen beobachten</b>. Die Beobachtung prüft standardmäßig eine Stunde lang alle zehn Sekunden gespeicherte Änderungen. Mehrere Änderungen können zusammenfallen. Bestimmte Pfade und größere Dateien werden ausgelassen. <b>Pause</b> beendet die eigene Beobachtung. Mit <b>Abgleichen</b> prüfst du den Ordner ohne Sitzungsbeginn.</span><span lang="en">Open <b>Fortsetzen</b> and select <b>Änderungen beobachten</b>. By default the monitor checks saved changes every ten seconds for one hour. Edits can be grouped. Some paths and larger files are excluded. Use <b>Pause</b> to stop your monitor or <b>Abgleichen</b> to compare without starting a session.</span></p>
+        <p><span lang="de">Öffne <b>Fortsetzen</b> und wähle <b>Änderungen beobachten</b>. Die Beobachtung prüft standardmäßig eine Stunde lang alle zehn Sekunden gespeicherte Änderungen. Dabei können automatisch Zwischenstände entstehen. Deinen nächsten Schritt speicherst du selbst mit <b>Checkpoint setzen</b>. Mehrere Änderungen können zusammenfallen. Bestimmte Pfade und größere Dateien werden ausgelassen. <b>Pause</b> beendet die eigene Beobachtung. Mit <b>Abgleichen</b> prüfst du den Ordner ohne Sitzungsbeginn.</span><span lang="en">Open <b>Fortsetzen</b> and select <b>Änderungen beobachten</b>. By default the monitor checks saved changes every ten seconds for one hour. The monitor can record automatic checkpoints. Save your next step yourself with <b>Checkpoint setzen</b>. Edits can be grouped. Some paths and larger files are excluded. Use <b>Pause</b> to stop your monitor or <b>Abgleichen</b> to compare without starting a session.</span></p>
       </details>
       <details>
         <summary><span lang="de">Brauche ich Git, GitHub oder ChatGPT?</span><span lang="en">Do I need Git, GitHub or ChatGPT?</span><svg class="icon i-plus" aria-hidden="true"><use href="#plus"/></svg></summary>
@@ -216,6 +290,9 @@
   <div class="footline">
     <a class="brand" href="#top"><svg class="icon i-brand" aria-hidden="true"><use href="#brand"/></svg>CL NG</a>
     <div class="foot-links">
+
+      <a href="https://x.com/emre_er0669" rel="noreferrer"><span lang="de">Entwickelt von Emre</span><span lang="en">Developed by Emre</span> · @emre_er0669</a>
+
 
       <a href="https://github.com/emre06er69-gif/cl-ng/blob/main/PRIVACY.md" rel="noreferrer"><span lang="de">Datenschutz und Bedingungen</span><span lang="en">Privacy and terms</span></a>
       <a href="https://github.com/emre06er69-gif/cl-ng/issues/new" rel="noreferrer">Support <svg class="icon i-external" aria-hidden="true"><use href="#external"/></svg></a>

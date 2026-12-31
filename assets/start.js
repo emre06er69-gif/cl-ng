@@ -15,20 +15,37 @@
 
   const words = {
     de: {
-      title: document.title,
-      description: description.content,
+      title: "CL NG · Neuer Chat. Dasselbe Projekt.",
+      description: "Mit CL NG sicherst du lokale Checkpoints, prüfst Codeänderungen und übergibst den nächsten Schritt an ChatGPT oder Codex. 14 Tage für Windows testen.",
       copied: "Übergabe kopiert.",
+      code: "Kopiert.",
+      full: "In Originalgröße öffnen",
       manual: "Der Text ist markiert. Kopiere ihn über das Kontextmenü.",
-      text: "Atlas · Checkpoint #12\nZiel ist es, Leerzeilen beim Import zu behalten. Die Parser-Tests bestanden um 09:12. Um 09:26 wurde parser.py geändert. Ein neuer Test ist noch offen.\n\nPrüfe die Änderung und schlage einen Test mit zwei Leerzeilen vor.",
+      text: "Atlas · Checkpoint #2\nZiel ist es, Leerzeilen beim Import zu behalten. Die Parser-Tests bestanden um 09:12. Um 09:26 wurde parser.py geändert. Ein neuer Test ist noch offen.\n\nPrüfe die Änderung und schlage einen Test mit zwei Leerzeilen vor.",
     },
     en: {
-      title: "CL NG · Context Link Next Generation — New chat. Same project.",
-      description: "Save checkpoints locally, compare changes and hand off the next step to a fresh AI chat. Try CL NG for Windows for 14 days.",
+      title: "CL NG · New chat. Same project.",
+      description: "Save checkpoints locally, review code changes and resume work in ChatGPT or Codex. Try CL NG for Windows free for 14 days.",
       copied: "Handoff copied.",
+      code: "Copied.",
+      full: "Open original size",
       manual: "The text is selected. Use the context menu to copy it.",
-      text: "Atlas · Checkpoint #12\nGoal is to preserve blank lines on import. The parser tests passed at 09:12. At 09:26 parser.py changed. A fresh test is still needed.\n\nReview the change and suggest a test with two blank lines.",
+      text: "Atlas · Checkpoint #2\nGoal is to preserve blank lines on import. The parser tests passed at 09:12. At 09:26 parser.py changed. A fresh test is still needed.\n\nReview the change and suggest a test with two blank lines.",
     },
   };
+  const staticSite = root.dataset.site;
+  // Preserve relative assets when a language toggle changes the URL in place.
+  const base = new URL(staticSite === "en" ? "../" : "./", location.href);
+  if (staticSite && /^https?:$/.test(location.protocol)) {
+    const icon = one('link[rel="icon"]');
+    icon.href = new URL(icon.getAttribute("href"), location.href).href;
+    all(".gallery a").forEach((link) => {
+      const image = link.querySelector("img");
+      const source = new URL(image.getAttribute("src"), location.href).href;
+      link.href = source;
+      image.src = source;
+    });
+  }
   let action = 0;
   function showLanguage(lang) {
     action++;
@@ -36,37 +53,95 @@
     document.title = words[lang].title;
     description.content = words[lang].description;
     languages.forEach((btn) => btn.setAttribute("aria-pressed", String(btn.dataset.lang === lang)));
-    one("[data-guide]").href = "https://github.com/emre06er69-gif/cl-ng" + (lang === "de" ? "#deutsch" : "");
+    one("[data-guide]").href = "https://github.com/emre06er69-gif/cl-ng" + (lang === "de" ? "#deutsch" : "#english");
+    all(".copy-status").forEach((el) => { el.textContent = ""; });
     sample.value = words[lang].text;
     feedback.textContent = "";
   }
-  function fromLocation() {
-    showLanguage(location.hash === "#en" || new URLSearchParams(location.search).get("lang") === "en" ? "en" : "de");
-  }
-  languages.forEach((btn) => btn.addEventListener("click", () => {
-    const lang = btn.dataset.lang;
-    showLanguage(lang);
+  function setAddress(lang) {
+    if (!/^https?:$/.test(location.protocol)) return;
     const url = new URL(location.href);
-    if (lang === "de") url.searchParams.delete("lang");
+    if (staticSite) url.pathname = base.pathname + (lang === "en" ? "en/" : "");
+    if (staticSite || lang === "de") url.searchParams.delete("lang");
     else url.searchParams.set("lang", lang);
     if (url.hash === "#en") url.hash = "";
-    if (/^https?:$/.test(location.protocol)) history.replaceState(null, "", url);
+    if (url.href !== location.href) history.replaceState(null, "", url);
+  }
+  function fromLocation() {
+    const query = new URLSearchParams(location.search).get("lang");
+    const path = location.pathname.replace(/index\.html$/, "");
+    const lang = location.hash === "#en" || query === "en" ||
+      (query !== "de" && staticSite && path === base.pathname + "en/") ? "en" : "de";
+    showLanguage(lang);
+    setAddress(lang);
+    if (location.hash === "#trial" || location.hash === "#codex") {
+      one(location.hash).open = true;
+    }
+  }
+  languages.forEach((btn) => btn.addEventListener("click", () => {
+    showLanguage(btn.dataset.lang);
+    setAddress(btn.dataset.lang);
   }));
   fromLocation();
-  if (location.hash === "#en" && /^https?:$/.test(location.protocol)) {
-    const url = new URL(location.href);
-    url.searchParams.set("lang", "en");
-    url.hash = "";
-    history.replaceState(null, "", url);
-  }
   window.addEventListener("popstate", fromLocation);
+  window.addEventListener("hashchange", fromLocation);
+  all('a[href="#trial"]').forEach((link) => link.addEventListener("click", () => {
+    one("#trial").open = true;
+  }));
+  const dialog = one(".product-shots dialog");
+  if (dialog.showModal) {
+    const caption = one("#shot-caption");
+    const frame = dialog.querySelector("img");
+    all(".gallery a").forEach((link) => {
+      link.setAttribute("aria-haspopup", "dialog");
+      link.addEventListener("click", (ev) => {
+        if (ev.ctrlKey || ev.metaKey || ev.shiftKey || ev.altKey || ev.button !== 0) return;
+        ev.preventDefault();
+        frame.src = link.href;
+        frame.alt = link.innerText.trim();
+        caption.href = link.href;
+        caption.textContent = frame.alt + " · " + words[root.lang].full;
+        dialog.showModal();
+      });
+    });
+    dialog.querySelector("button").addEventListener("click", () => dialog.close());
+    dialog.addEventListener("click", (ev) => {
+      if (ev.target === dialog) dialog.close();
+    });
+  }
+  all("[data-copy]").forEach((button) => {
+    button.hidden = false;
+    const field = document.getElementById(button.dataset.copy);
+    const status = button.nextElementSibling;
+    button.addEventListener("click", async () => {
+      const current = ++action;
+      status.textContent = "";
+      try {
+        await navigator.clipboard.writeText(field.textContent);
+        if (current === action) status.textContent = words[root.lang].code;
+      } catch {
+        if (current !== action) return;
+        field.parentElement.focus();
+        const range = document.createRange();
+        range.selectNodeContents(field);
+        const selection = window.getSelection();
+        selection.removeAllRanges();
+        selection.addRange(range);
+        status.textContent = words[root.lang].manual;
+      }
+    });
+  });
 
   toggle.hidden = false;
   function menu(open) {
     header.classList.toggle("menu-open", open);
     toggle.setAttribute("aria-expanded", String(open));
   }
-  toggle.addEventListener("click", () => menu(!header.classList.contains("menu-open")));
+  toggle.addEventListener("click", () => {
+    const opening = !header.classList.contains("menu-open");
+    menu(opening);
+    if (opening) one("nav a").focus();
+  });
   document.addEventListener("click", (ev) => {
     if (header.classList.contains("menu-open") && !toggle.contains(ev.target)) menu(false);
   });

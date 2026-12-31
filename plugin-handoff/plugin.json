@@ -2,17 +2,19 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "cl-ng-handoff",
   "version": "10.0.0",
-  "description": "Context Link Next Generation (CL NG) helps you resume a software project from a handoff you share, review changes and draft the next checkpoint.",
+  "description": "Review a CL NG handoff you paste and draft the next checkpoint. No background sync or direct file access. | Prüft eingefügte Übergaben und entwirft den nächsten Checkpoint. Kein eigener Dateizugriff.",
   "extensions": {
     "com.openai": {
       "interface": {
         "displayName": "Context Link Next Generation",
-        "shortDescription": "CL NG Handoff · Resume from a shared checkpoint",
-        "websiteURL": "https://github.com/emre06er69-gif/cl-ng",
+        "shortDescription": "Review a handoff · Übergabe prüfen",
+        "websiteURL": "https://emre06er69-gif.github.io/cl-ng/",
         "defaultPrompt": [
           "Review my CL NG checkpoint and identify the first check before resuming.",
           "Prüfe meine CL-NG-Übergabe und formuliere den nächsten sicheren Schritt."
-        ]
+        ],
+        "composerIcon": "./assets/cl-ng.png",
+        "logo": "./assets/cl-ng.png"
       }
     }
   }

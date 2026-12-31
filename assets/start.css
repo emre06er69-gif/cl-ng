@@ -219,7 +219,7 @@ details + details { border-top: 1px solid var(--line) }
 summary { justify-content: space-between; font-size: 17px; font-weight: 500; letter-spacing: -.017em; gap: 20px; padding-block: 22px; list-style: none }
 summary::-webkit-details-marker { display:none }
 summary .icon { color: var(--muted); transition: transform .18s ease }
-details[open] .icon { transform: rotate(45deg); color: var(--orange) }
+details[open] summary .icon { transform: rotate(45deg); color: var(--orange) }
 summary:hover .icon { color: var(--orange) }
 details p { color: var(--muted); font-size: 15px; line-height: 1.65; padding: 0 32px 24px 0 }
 details b { color:#dedee4; font-weight: 510 }
@@ -396,4 +396,86 @@ footer p { font-size: 12px; color: var(--quiet); margin-top: 18px; line-height: 
   .continuation { color:CanvasText; background:none; -webkit-text-fill-color:currentColor }
   .release { border: 1px solid CanvasText }
   .steps button[aria-pressed=true] { border-color: Highlight }
+}
+
+/* Screenshots keep direct image links for readers without JavaScript. */
+.short-label { display:none }
+.product-shots { padding-block: 0 84px }
+.shots-title { display:flex; gap:18px; align-items:baseline; margin-bottom:22px; flex-wrap:wrap }
+.shots-title h2 { font-size:23px; font-weight:550; letter-spacing:-.03em }
+.shots-title p, .launch p, .instructions p { color:var(--muted); font-size:14px; line-height:1.55 }
+.gallery { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:20px }
+.gallery a { display:block; min-width:0; border-radius:12px; cursor:zoom-in }
+.gallery img { width:100%; display:block; height:auto; border:1px solid #ffffff24; border-radius:12px }
+.gallery a > span { display:flex; gap:12px; align-items:center; justify-content:space-between; color:#d5d6dc; font-size:14px; font-weight:490; margin-top:12px; padding:0 3px }
+.gallery .icon { width:16px; height:16px; color:var(--quiet) }
+.gallery a:hover img { border-color:#ffa87488 }
+.gallery a:hover span, .gallery a:hover .icon { color:var(--orange) }
+.product-shots dialog { color:var(--fg); background:#101115; padding:0 14px; border:1px solid #ffffff30; border-radius:15px; max-width:96vw; max-height:96dvh }
+.product-shots dialog::backdrop { background:#020307de }
+.product-shots dialog img { display:block; width:min(1440px,90vw,132vh); height:auto; border:1px solid var(--line); border-radius:6px }
+.dismiss, #shot-caption { display:flex; align-items:center; min-height:46px; gap:10px; font-size:14px }
+.dismiss { margin-left:auto; padding-inline:6px }
+#shot-caption { color:#ffb484; width:fit-content; padding-block:10px }
+body:has(dialog[open]) { overflow:hidden }
+.plugin, .feature { min-width:0 }
+.plugin-text,.launch > *, .instructions { min-width:0 }
+.plugin-text .instructions { margin-top:24px; border-block:1px solid var(--line) }
+.instructions summary { font-size:15px; padding-block:16px; gap:12px }
+.instructions p { padding:0 0 12px }
+.instructions a, .download-row p a, .lang-link { text-decoration:underline; text-underline-offset:3px; color:var(--fg) }
+.instructions[open] summary .icon { transform:rotate(45deg) }
+.instructions[open] .snippet .icon { transform:none }
+.snippet { display:flex; align-items:center; flex-wrap:wrap; gap:0 14px; font-size:13px; padding:0 0 10px }
+.snippet pre { margin:0; width:100%; white-space:pre-wrap; overflow-wrap:anywhere; color:#ededf2; border:1px solid #ffffff20; background:#0b0c10; padding:12px; border-radius:9px; user-select:all }
+.snippet code { font:13px/1.58 var(--mono) }
+.snippet button { color:#ffae7e; min-height:44px }
+.snippet .icon { width:16px; height:16px }
+.copy-status { color:var(--muted) }
+#download-info { border-radius:16px; border:1px solid var(--line); background:#111216 }
+#download-info .download-row { border:none; border-radius:16px 16px 0 0; border-bottom:1px solid var(--line) }
+.download-row h2 > span { display:inline-block; white-space:normal }
+.download-row h2 span span { margin-left:0 }
+.launch { display:grid; grid-template-columns:1.07fr 1fr; gap:7%; padding:28px clamp(20px, 2.8vw, 40px) 32px }
+.launch b { white-space:nowrap }
+.launch h3 { font-size:17px; font-weight:550 }
+.launch p { margin-top:8px }
+.launch .instructions { align-self:start; border-bottom:1px solid var(--line) }
+.launch summary { padding-top:4px }
+@media (max-width: 1030px) {
+  .long-label { display:none }
+  .short-label { display:inline }
+  .product-shots { padding-bottom:60px }
+  .gallery { gap:14px }
+  .launch { gap:4% }
+}
+@media (min-width:781px) and (max-width:930px) {
+  .actions .btn { padding-inline:11px; gap:7px; font-size:13px }
+  .meta > *:not(:first-child)::before { margin-inline:7px }
+  nav { font-size:13px; gap:17px }
+}
+@media (max-width:780px) {
+  .product-shots { padding-bottom:46px }
+  .shots-title { margin-bottom:18px; gap:4px; display:grid }
+  .gallery { display:flex; overflow:auto; gap:16px; padding:7px 0; scroll-snap-type:x proximity }
+  .gallery a { flex:0 0 min(82%,380px); scroll-snap-align:start }
+  .gallery a > span { margin-block:8px 13px }
+  .gallery a:focus-visible { outline-offset:-2px }
+  .launch { grid-template-columns:1fr; gap:18px; padding:20px }
+  .launch summary { padding:10px 0 14px }
+  .foot-links { row-gap:6px }
+  .foot-links a { padding-block:7px }
+  .foot-links a:first-child { flex-basis:100% }
+  #shot-caption { max-width:84vw }
+}
+@media (max-width:490px) {
+  .actions .btn { gap:6px; padding-inline:11px }
+  .meta > *:not(:first-child)::before { margin-inline:6px }
+  .download-row h2 > span { display:block; margin:4px 0 0 }
+}
+@media (max-width:373px) {
+  .actions .btn { padding-inline:8px; gap:5px }
+  .actions .quiet .icon { display:none }
+  .meta { font-size:11px }
+  .meta > *:not(:first-child)::before { margin-inline:5px }
 }
