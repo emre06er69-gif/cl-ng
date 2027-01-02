@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "cl-ng-handoff",
-  "version": "10.0.0",
-  "description": "Review a CL NG handoff you paste and draft the next checkpoint. No background sync or direct file access. | Prüft eingefügte Übergaben und entwirft den nächsten Checkpoint. Kein eigener Dateizugriff.",
+  "version": "10.4.0",
+  "description": "Review a pasted CL NG handoff, flag changed files and draft the next checkpoint. No direct file access. | Prüft eingefügte Übergaben, markiert Änderungen und entwirft den nächsten Checkpoint.",
   "extensions": {
     "com.openai": {
       "interface": {
@@ -10,8 +10,8 @@
         "shortDescription": "Review a handoff · Übergabe prüfen",
         "websiteURL": "https://emre06er69-gif.github.io/cl-ng/",
         "defaultPrompt": [
-          "Review my CL NG checkpoint and identify the first check before resuming.",
-          "Prüfe meine CL-NG-Übergabe und formuliere den nächsten sicheren Schritt."
+          "Review my CL NG handoff. What changed after the checkpoint and what should I check first?",
+          "Prüfe meine CL-NG-Übergabe. Welche Datei hat sich seit dem Checkpoint geändert und was sollte ich zuerst prüfen?"
         ],
         "composerIcon": "./assets/cl-ng.png",
         "logo": "./assets/cl-ng.png"

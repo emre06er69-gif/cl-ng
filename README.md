@@ -6,15 +6,22 @@
 
 **New chat. Same project.** CL NG compares your working folder with your last checkpoint and prepares a handoff for ChatGPT or Codex.
 
-**V10.0.0 · Windows x64 · 14 Tage kostenlos / 14-day trial · Deutsche Oberfläche / German UI**
+**V10.4.0 · Windows x64 · 14 Tage kostenlos / 14-day trial · Deutsche Oberfläche / German UI**
 
-[Windows-ZIP · 15,8 MB](https://github.com/emre06er69-gif/cl-ng/releases/download/v10.0.0/CL-NG-Windows-x64-10.0.0.zip) · [ChatGPT plugin](https://github.com/emre06er69-gif/cl-ng/releases/download/v10.0.0/CL-NG-Handoff-10.0.0.zip) · [Codex](#codex) · [SHA-256](https://github.com/emre06er69-gif/cl-ng/releases/download/v10.0.0/SHA256SUMS.txt)
+[Windows-ZIP · 15,9 MB](https://github.com/emre06er69-gif/cl-ng/releases/download/v10.4.0/CL-NG-Windows-x64-10.4.0.zip) · [ChatGPT plugin](https://github.com/emre06er69-gif/cl-ng/releases/download/v10.4.0/CL-NG-Handoff-10.4.0.zip) · [Codex](#codex) · [SHA-256](https://github.com/emre06er69-gif/cl-ng/releases/download/v10.4.0/SHA256SUMS.txt)
 
 [![CL NG Control Center · Atlas · Checkpoint 2 und nächster Schritt / Checkpoint 2 and next step](assets/control-center.png)](assets/control-center.png)
 
 *Originalaufnahme mit Beispieldaten / Actual Windows application with sample data* · [Abgleich / Comparison](assets/compare.png) · [Übergabe / Handoff](assets/resume.png)
 
 ## Deutsch
+
+### Neu in V10.4.0
+
+- **Übergabe wählen.** Die Automatik passt den Text an den aktuellen Stand an. Wähle bei Bedarf die Kurzansicht oder die Vollansicht und prüfe den Text vor dem Teilen.
+- **Änderungen nach der Pause erkennen.** Der Abgleich weist auf geänderte Dateien hin. Frühere Prüfergebnisse bleiben dem damaligen Stand zugeordnet.
+- **Gezielter prüfen.** Bei wiederkehrenden Fehlern helfen Hinweise aus früheren Testläufen im selben Projekt. Du entscheidest, welche Prüfung du ausführst.
+
 
 ### In drei Schritten zum nächsten Chat
 
@@ -30,7 +37,7 @@ Für Entwickler, die zwischen Aufträgen, Chats oder KI-Werkzeugen wechseln. Ein
 
 ### Was passiert nach 14 Tagen?
 
-Die Frist beginnt beim ersten lokalen Start pro Windows-Profil. Danach sind neue Checkpoints gesperrt. Du kannst weiterhin lesen, Übergaben öffnen, exportieren und zuvor geschützte Dateien retten. Für neue Checkpoints nach der Testzeit ist künftig eine Lizenz vorgesehen. Die Freischaltung ist in Vorbereitung. Diese Version hat keine Kauffunktion und löst keine Abbuchung aus.
+Die Frist beginnt beim ersten lokalen Start pro Windows-Profil. Danach sind neue Checkpoints gesperrt. Du kannst weiterhin lesen, Übergaben öffnen, exportieren und zuvor geschützte Dateien retten. Ein Update startet die Frist nicht neu. Diese Version hat keine Kauffunktion und löst keine Abbuchung aus.
 
 <details>
 <summary>Windows SmartScreen und SHA-256 prüfen</summary>
@@ -38,10 +45,10 @@ Die Frist beginnt beim ersten lokalen Start pro Windows-Profil. Danach sind neue
 Die Anwendung ist nicht digital signiert. SmartScreen kann eine Warnung anzeigen. Lass die Schutzfunktionen aktiv und prüfe die Downloadquelle. Öffne PowerShell im Downloadordner.
 
 ```powershell
-Get-FileHash .\CL-NG-Windows-x64-10.0.0.zip -Algorithm SHA256
+Get-FileHash .\CL-NG-Windows-x64-10.4.0.zip -Algorithm SHA256
 ```
 
-Vergleiche den vollständigen Hash mit der Windows-Zeile in [SHA256SUMS.txt](https://github.com/emre06er69-gif/cl-ng/releases/download/v10.0.0/SHA256SUMS.txt). Bei Abweichungen oder Zweifeln die Datei nicht starten.
+Vergleiche den vollständigen Hash mit der Windows-Zeile in [SHA256SUMS.txt](https://github.com/emre06er69-gif/cl-ng/releases/download/v10.4.0/SHA256SUMS.txt). Bei Abweichungen oder Zweifeln die Datei nicht starten.
 
 </details>
 
@@ -56,13 +63,20 @@ Pausiere die Sitzung, sichere das Journal und beende die laufende Anwendung. Ent
 
 Der optionale Skill prüft ausschließlich den Text, den du bewusst einfügst. Er hat keinen eigenen Zugriff auf Dateien oder Journal und synchronisiert nichts im Hintergrund. Entferne vertrauliche Informationen. Prüfe die Antwort am Projekt und speichere den neuen Stand selbst.
 
-Importiere die [Plugin-ZIP](https://github.com/emre06er69-gif/cl-ng/releases/download/v10.0.0/CL-NG-Handoff-10.0.0.zip) unverändert in ChatGPT im Web unter **Plugins → ZIP-Datei hinzufügen**, sofern verfügbar. Wähle **Context Link Next Generation**. Manuelle Updates erfordern einen neuen Import. Alternativ nutze [Codex](#codex) oder füge die Übergabe direkt in einen Chat ein.
+Importiere die [Plugin-ZIP](https://github.com/emre06er69-gif/cl-ng/releases/download/v10.4.0/CL-NG-Handoff-10.4.0.zip) unverändert in ChatGPT im Web unter **Plugins → ZIP-Datei hinzufügen**, sofern verfügbar. Wähle **Context Link Next Generation**. Manuelle Updates erfordern einen neuen Import. Alternativ nutze [Codex](#codex) oder füge die Übergabe direkt in einen Chat ein.
 
 > Beispiel für Atlas · Der Parser-Test war erfolgreich. Danach wurde parser.py geändert. Welche Prüfung sollte ich vor dem nächsten Checkpoint wiederholen?
 
 [Datenschutz und Testbedingungen](PRIVACY.md#deutsch) · [Interaktives Beispiel](https://emre06er69-gif.github.io/cl-ng/#start) · [Hilfe](#support)
 
 ## English
+
+### New in V10.4.0
+
+- **Choose a handoff.** Automatic adapts the text to the current project state. You can also choose Short or Full. Review the text before sharing it.
+- **Spot changes after a break.** Compare files against your checkpoint to see what changed. Earlier test results remain linked to the state they covered.
+- **Choose your next check.** When a failure repeats, CL NG can suggest checks based on earlier runs in the same project. You choose what to run.
+
 
 ### Resume in three steps
 
@@ -78,7 +92,7 @@ Developers switching between tasks, chats or AI tools. A Git commit records a co
 
 ### What happens after 14 days?
 
-The trial starts on first launch per Windows profile. New checkpoints are locked after expiry. Reading, opening handoffs, exporting and recovering previously protected files remain available. We plan to offer a license for new checkpoints after the trial. Activation is in development. This version has no purchase option or automatic charge.
+The trial starts on first launch per Windows profile. New checkpoints are locked after expiry. Reading, opening handoffs, exporting and recovering previously protected files remain available. Updating does not restart the trial. This version has no purchase option or automatic charge.
 
 <details>
 <summary>Windows SmartScreen and SHA-256 verification</summary>
@@ -86,10 +100,10 @@ The trial starts on first launch per Windows profile. New checkpoints are locked
 This app is unsigned. SmartScreen may show a warning. Keep protections enabled and verify the download source. Open PowerShell in your download folder.
 
 ```powershell
-Get-FileHash .\CL-NG-Windows-x64-10.0.0.zip -Algorithm SHA256
+Get-FileHash .\CL-NG-Windows-x64-10.4.0.zip -Algorithm SHA256
 ```
 
-Compare the entire hash with the Windows entry in [SHA256SUMS.txt](https://github.com/emre06er69-gif/cl-ng/releases/download/v10.0.0/SHA256SUMS.txt). If you are unsure or the hash differs, do not run the file.
+Compare the entire hash with the Windows entry in [SHA256SUMS.txt](https://github.com/emre06er69-gif/cl-ng/releases/download/v10.4.0/SHA256SUMS.txt). If you are unsure or the hash differs, do not run the file.
 
 </details>
 
@@ -104,7 +118,7 @@ Pause your session, back up your journal and close the previous app. Extract the
 
 The optional skill reviews only the text you choose to paste. It has no file or journal access of its own and performs no background sync. Remove confidential details. Check suggestions against your project and save the next checkpoint yourself.
 
-In ChatGPT on the web, choose **Plugins → Add ZIP file** if available. Import the [plugin ZIP](https://github.com/emre06er69-gif/cl-ng/releases/download/v10.0.0/CL-NG-Handoff-10.0.0.zip) unchanged. Select **Context Link Next Generation**. You may need workspace permission. Import again for updates. Alternatively, use [Codex](#codex) or paste the handoff directly in a chat.
+In ChatGPT on the web, choose **Plugins → Add ZIP file** if available. Import the [plugin ZIP](https://github.com/emre06er69-gif/cl-ng/releases/download/v10.4.0/CL-NG-Handoff-10.4.0.zip) unchanged. Select **Context Link Next Generation**. You may need workspace permission. Import again for updates. Alternatively, use [Codex](#codex) or paste the handoff directly in a chat.
 
 > Atlas example · The parser test passed. Then parser.py changed. Which check should I repeat before saving the next checkpoint?
 
@@ -117,13 +131,13 @@ Für die Codex-CLI mit Plugin-Unterstützung. Prüfe zuerst den [Skill](plugin-h
 For the Codex CLI with plugin support. Review the [skill](plugin-handoff/skills/cl-ng-handoff/SKILL.md) first. These commands install the pinned release. The plugin ID remains `cl-ng-handoff`.
 
 ```sh
-codex plugin marketplace add emre06er69-gif/cl-ng --ref v10.0.0
+codex plugin marketplace add emre06er69-gif/cl-ng --ref v10.4.0
 codex plugin add cl-ng-handoff@cl-ng-tools
 ```
 
-Die zusätzlichen Symbole in `main` gehören zur neuen Darstellung im Repository. Die Windows-ZIP und die Plugin-ZIP der Version 10.0.0 bleiben unverändert.
+Die 14-tägige Testzeit gilt für die Windows-App. Das optionale Handoff-Plugin verarbeitet nur Text, den du selbst einfügst. Deine ChatGPT- oder Codex-Nutzung unterliegt weiterhin den Bedingungen deines Kontos.
 
-The new icons are part of the repository presentation on `main`. The unsigned Windows ZIP and the plugin ZIP for version 10.0.0 remain unchanged.
+The 14-day trial applies to the Windows app. The optional handoff plugin works only with text you paste. Your usual ChatGPT or Codex account terms still apply.
 
 ## Support
 

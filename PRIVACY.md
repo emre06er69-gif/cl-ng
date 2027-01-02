@@ -1,6 +1,6 @@
 # Context Link Next Generation · Daten und Testbedingungen / Data and trial terms
 
-[Deutsch](#deutsch) · [English](#english) · [CL NG V10.0.0](README.md)
+[Deutsch](#deutsch) · [English](#english) · [CL NG V10.4.0](README.md)
 
 ## Deutsch
 
@@ -8,7 +8,7 @@
 
 Du darfst die Software auf Windows x64 für 14 Tage zur Erprobung herunterladen und ausführen. Die Frist beginnt mit dem ersten lokalen Start, gilt für alle Ordner im selben Windows-Profil und verwendet die Systemuhr. Ein Update erhält den Fristbeginn. Nach Ablauf sind neue Checkpoints gesperrt. Du kannst weiterhin lesen, Übergaben öffnen, exportieren und zuvor geschützte Dateien wiederherstellen.
 
-Für die Nutzung neuer Checkpoints nach der Testzeit ist eine Lizenz geplant. Die Freischaltung ist in Vorbereitung. Diese Version bietet keinen Kauf an, aktiviert kein gehostetes Konto und löst weder eine Zahlung noch eine automatische Verlängerung aus.
+Die 14 Tage gelten für die Windows-App. Diese Version bietet keinen Kauf an, aktiviert kein gehostetes Konto und löst weder eine Zahlung noch eine automatische Verlängerung aus.
 
 ### Lokale Daten
 
@@ -32,7 +32,7 @@ Die Windows-Software wird zur Erprobung angeboten. Dieses Repository erteilt kei
 
 You may download and run this build to evaluate CL NG on Windows x64 for 14 days. The local period begins on first launch, spans all folders in the same Windows profile and uses the system clock. Updating preserves the original start date. New checkpoints are locked after expiry. You can still read records, open handoffs, export and recover previously protected files.
 
-We plan to offer a license for new checkpoints after the trial. Activation is in development. This build has no purchase flow, does not activate a hosted account and triggers no payments or automatic renewals.
+The 14 days apply to the Windows app. This build has no purchase flow, does not activate a hosted account and triggers no payments or automatic renewals.
 
 ### Local data
 
